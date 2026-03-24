@@ -1,10 +1,12 @@
 ---
 name: dating-coach
 description: >
-  Dating coach for real relationships. Analyze dating situations, plan dates,
-  decode mixed signals, handle rejection, build attraction naturally.
-  First date advice, texting strategy, when to make a move, read body language cues.
-  Works for dating apps (Tinder, Bumble, Hinge) and real-life dating.
+  Your AI dating coach for building real, meaningful relationships. Get first date
+  planning, texting strategy, and advice on when to make a move. Learn to handle
+  rejection with confidence, decode mixed signals, escape the friend zone, and build
+  genuine attraction. Covers dating app strategy (Tinder, Bumble, Hinge), cold approach
+  tips, body language reading, and conversation skills. From situationship confusion
+  to committed relationship growth — practical coaching, not pickup artist tricks.
 metadata:
   openclaw:
     emoji: "🎯"
